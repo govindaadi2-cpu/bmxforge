@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMXForge - Ride Hard, Trick Harder</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .hero { 
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)), 
+                  url('images/hero-bmx.jpg') center/cover no-repeat; 
+      height: 100vh;
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+  <!-- Navbar -->
+  <nav class="bg-black sticky top-0 z-50 border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="text-3xl font-bold tracking-tighter">BMX<span class="text-orange-500">FORGE</span></div>
+      <div class="flex gap-8 text-sm font-medium">
+        <a href="#bikes" class="hover:text-orange-500 transition">Bikes</a>
+        <a href="#gallery" class="hover:text-orange-500 transition">Gallery</a>
+        <a href="#" class="hover:text-orange-500 transition">Shop</a>
+        <a href="#" class="hover:text-orange-500 transition">Community</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero flex items-center">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h1 class="text-6xl md:text-7xl font-bold mb-6 leading-tight">
+        NO HANDS.<br>NO LIMITS.
+      </h1>
+      <p class="text-xl md:text-2xl mb-10 text-zinc-300">
+        Built for the streets, parks, and dirt jumps. Ride harder, trick better.
+      </p>
+      <a href="#bikes" class="inline-block bg-orange-500 hover:bg-orange-600 text-black font-semibold px-10 py-4 rounded-full text-lg transition">
+        Explore BMX Bikes →
+      </a>
+    </div>
+  </section>
+
+  <!-- Featured Bikes with Detailed Explanations -->
+  <section id="bikes" class="max-w-7xl mx-auto px-6 py-20">
+    <h2 class="text-4xl font-bold text-center mb-4">Our BMX Lineup</h2>
+    <p class="text-center text-zinc-400 mb-12 max-w-2xl mx-auto">
+      Every bike is designed for real riding situations. Here’s a clear explanation of what each model is best used for.
+    </p>
+    
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Bike 1 -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden group">
+        <img src="images/trick1.jpg" alt="Shadow Pro BMX" class="w-full h-80 object-cover group-hover:scale-105 transition">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold mb-1">Shadow Pro</h3>
+          <p class="text-orange-500 font-medium mb-4">Freestyle / Street</p>
+          
+          <div class="space-y-4 text-sm leading-relaxed text-zinc-300">
+            <p><strong>Best used for:</strong> Street riding, technical tricks, grinding rails, stairs, and daily sessions in urban areas.</p>
+            
+            <p>This bike is perfect if you like doing tricks on the streets — manuals, tailwhips, barspins, and wall rides. Its lightweight chromoly frame makes it easy to carry and flick around quickly. Great for beginners who want to progress fast and experienced riders who ride every day.</p>
+            
+            <p class="text-xs border-t border-zinc-700 pt-4">
+              <strong>Key Benefits:</strong> Responsive handling • Lightweight (10.8 kg) • Durable for daily abuse
+            </p>
+          </div>
+
+          <div class="mt-6 flex justify-between items-end">
+            <span class="text-3xl font-bold">$449</span>
+            <button class="bg-white text-black px-6 py-3 rounded-2xl font-medium hover:bg-orange-500 hover:text-white transition">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bike 2 -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden group">
+        <img src="images/trick2.jpg" alt="Rampage DJ BMX" class="w-full h-80 object-cover group-hover:scale-105 transition">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold mb-1">Rampage DJ</h3>
+          <p class="text-orange-500 font-medium mb-4">Dirt Jump</p>
+          
+          <div class="space-y-4 text-sm leading-relaxed text-zinc-300">
+            <p><strong>Best used for:</strong> Dirt jumps, pump tracks, big air, and dirt trails.</p>
+            
+            <p>Choose this bike when you want to jump high and land confidently. The stronger frame and optimized geometry help you gain speed and control in the air. Ideal for riders who love sending big jumps, practicing doubles, or riding pump tracks. It feels stable even at higher speeds.</p>
+            
+            <p class="text-xs border-t border-zinc-700 pt-4">
+              <strong>Key Benefits:</strong> Strong & stable • Good for bigger riders • Excellent for progression in jumps
+            </p>
+          </div>
+
+          <div class="mt-6 flex justify-between items-end">
+            <span class="text-3xl font-bold">$599</span>
+            <button class="bg-white text-black px-6 py-3 rounded-2xl font-medium hover:bg-orange-500 hover:text-white transition">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bike 3 -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden group">
+        <img src="images/trick3.jpg" alt="Pulse Park BMX" class="w-full h-80 object-cover group-hover:scale-105 transition">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold mb-1">Pulse Park</h3>
+          <p class="text-orange-500 font-medium mb-4">Park / Vert</p>
+          
+          <div class="space-y-4 text-sm leading-relaxed text-zinc-300">
+            <p><strong>Best used for:</strong> Skateparks, bowls, ramps, vert walls, and flowing lines.</p>
+            
+            <p>This is the bike for riders who spend most of their time in skateparks. The short chainstays and steep head angle make it very responsive — easy to pump, carve turns, and do tricks in the air. Perfect for bowl riding, ramp tricks, and learning advanced park maneuvers.</p>
+            
+            <p class="text-xs border-t border-zinc-700 pt-4">
+              <strong>Key Benefits:</strong> Super maneuverable • Lightweight (10.5 kg) • Great for flowing and technical park riding
+            </p>
+          </div>
+
+          <div class="mt-6 flex justify-between items-end">
+            <span class="text-3xl font-bold">$529</span>
+            <button class="bg-white text-black px-6 py-3 rounded-2xl font-medium hover:bg-orange-500 hover:text-white transition">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="bg-zinc-900 py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">BMX in Action</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <img src="images/hero-bmx.jpg" alt="BMX Dirt Jump" class="rounded-3xl w-full object-cover">
+        <img src="images/trick1.jpg" alt="Street BMX Trick" class="rounded-3xl w-full object-cover">
+        <img src="images/trick2.jpg" alt="Skatepark Jump" class="rounded-3xl w-full object-cover">
+        <img src="images/trick3.jpg" alt="Sunset Backflip" class="rounded-3xl w-full object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black py-12 border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 text-center text-zinc-500 text-sm">
+      <p>© 2026 BMXForge • Made for riders who live for the air.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
